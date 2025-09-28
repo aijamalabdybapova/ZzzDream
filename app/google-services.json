@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "416711971769",
+    "project_id": "zzzdream-dc1af",
+    "storage_bucket": "zzzdream-dc1af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416711971769:android:80fcf5acb68e8156a71c68",
+        "android_client_info": {
+          "package_name": "com.example.zzzdream"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxIZqgNT9d-TdSStxZY0aKudqMaAFD2YE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
